@@ -1,0 +1,145 @@
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\actions\chatgpt.ts
+  500:7  error  'existingLayouts' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\create-page\_components\Common\CardList.tsx
+  33:3  error  'addOutline' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\create-page\_components\CreatePage\CreatePage.tsx
+   3:17  error    'use' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+  23:6   warning  React Hook useEffect has a missing dependency: 'setPage'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\create-page\_components\RenderPage.tsx
+  11:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  13:21  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\create-page\page.tsx
+  4:10  error  'onAuthenticateUser' is defined but never used                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+  5:10  error  'redirect' is defined but never used                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  7:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  9:21  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\settings\page.tsx
+  1:10  error  'onAuthenticateUser' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\(dashboardPages)\shared\page.tsx
+   4:10  error  'client' is defined but never used              @typescript-eslint/no-unused-vars
+   5:10  error  'onAuthenticateUser' is defined but never used  @typescript-eslint/no-unused-vars
+  14:27  error  Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  45:12  error  'error' is defined but never used               @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\(pages)\layout.tsx
+  2:10  error  'onAuthenticateUser' is defined but never used  @typescript-eslint/no-unused-vars
+  6:10  error  'redirect' is defined but never used            @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\layout.tsx
+  3:10  error  'onAuthenticateUser' is defined but never used  @typescript-eslint/no-unused-vars
+  4:10  error  'redirect' is defined but never used            @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Editor\Editor.tsx
+  109:10  error  '_' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Navbar\PresentationMode.tsx
+  50:6  warning  React Hook useEffect has a missing dependency: 'onClose'. Either include it or remove the dependency array. If 'onClose' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Presentation\PresentationMode.tsx
+  51:6  warning  React Hook useEffect has a missing dependency: 'onClose'. Either include it or remove the dependency array. If 'onClose' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Sidebar\LeftSidebar\DraggableSlidePreview.tsx
+  28:36  error  'monitor' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Sidebar\LeftSidebar\LayoutPreview.tsx
+  7:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  9:24  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Sidebar\LeftSidebar\ScaledPreview.tsx
+  13:33  error  'index' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Sidebar\RightSidebar\Tabs\_components\LayoutPreviewItem.tsx
+  17:3  error  'onClick' is defined but never used    @typescript-eslint/no-unused-vars
+  19:3  error  'type' is defined but never used       @typescript-eslint/no-unused-vars
+  20:3  error  'component' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\Sidebar\RightSidebar\index.tsx
+  18:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  20:23  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\editor-sidebar\leftsidebar\ScaledPreview.tsx
+  13:26  error  'index' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\_components\rightSidebar\tabs\components-tab\LayoutPreviewItem.tsx
+  19:3  error  'type' is defined but never used       @typescript-eslint/no-unused-vars
+  20:3  error  'component' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\page.tsx
+  54:6  warning  React Hook useEffect has missing dependencies: 'params.presentationId', 'setCurrentTheme', 'setProject', 'setSlides', and 'setTheme'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\select-theme\_components\ThemePreview.tsx
+  14:14  error    The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  16:23  error    'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+  28:6   warning  React Hook useEffect has a missing dependency: 'params.presentationId'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                   react-hooks/exhaustive-deps
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\[presentationId]\select-theme\page.tsx
+  4:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  6:15  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\app\(protected)\presentation\page.tsx
+  3:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  5:15  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\Editor\List.tsx
+  4:10  error  'set' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\Editor\Table.tsx
+  3:10  error  'Input' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\Editor\TableOfContents.tsx
+  11:35  error  'onItemClick' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\Editor\components\TableOfContents.tsx
+  11:35  error  'onItemClick' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\Projects\index.tsx
+  21:31  error  'id' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\project-card\thumbnail-peview.tsx
+  36:11  warning  Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images  jsx-a11y/alt-text
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\components\global\upper-info-bar\upper-info-searchbar.tsx
+  6:14  error  The `{}` ("empty object") type allows any non-nullish value, including literals like `0` and `""`.
+- If that's what you want, disable this lint rule with an inline comment or configure the 'allowObjectTypes' rule option.
+- If you want a type meaning "any object", you probably want `object` instead.
+- If you want a type meaning "any value", you probably want `unknown` instead  @typescript-eslint/no-empty-object-type
+  8:20  error  'props' is defined but never used                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\hooks\use-toast.ts
+  21:7  error  'actionTypes' is assigned a value but only used as a type  @typescript-eslint/no-unused-vars
+
+D:\[Collage-Project]\AI-Presentation-Builder\src\lib\prisma.ts
+   2:13  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  24:24  error  A `require()` style import is forbidden   @typescript-eslint/no-require-imports
+  34:10  error  'error' is defined but never used         @typescript-eslint/no-unused-vars
+
+Γ£û 54 problems (48 errors, 6 warnings)
+

@@ -1,0 +1,108 @@
+src/actions/project.ts(238,36): error TS7006: Parameter 'project' implicitly has an 'any' type.
+src/app/(protected)/(pages)/(dashboardPages)/templates/page.tsx(14,10): error TS7006: Parameter 'project' implicitly has an 'any' type.
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(12,8): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/Headings.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/Headings.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/Headings" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(14,22): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/DropZone.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/DropZone.tsx' only in casing.
+  The file is in the program because:
+    Imported via "./DropZone" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(15,23): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/Paragraph.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/Paragraph.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/Paragraph" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(16,28): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/TableComponent.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/TableComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/TableComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(17,30): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ColumnComponents.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/ColumnComponents.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/ColumnComponents" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(18,25): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ImageComponent.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/ImageComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/ImageComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(19,24): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/BlockQuote.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/BlockQuote.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/BlockQuote" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(23,8): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ListComponent.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/ListComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/ListComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(24,24): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/CalloutBox.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/CalloutBox.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/CalloutBox" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(25,23): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/CodeBlock.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/CodeBlock.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/CodeBlock" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(26,29): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/TableOfContents.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/TableOfContents.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/TableOfContents" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx(27,21): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/Divider.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/components/Divider.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/components/global/editor/components/Divider" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/app/(protected)/presentation/[presentationId]/_components/Presentation/PresentationMode.tsx(4,42): error TS1149: File name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent.tsx' differs from already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/project-card/thumbnail-peview.tsx'
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ColumnComponents.tsx'
+    Imported via "../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Navbar/PresentationMode.tsx'
+    Imported via "../../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor-sidebar/leftsidebar/ScaledPreview.tsx'
+    Imported via "./MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/Editor.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+    Imported via "../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Presentation/PresentationMode.tsx'
+    Imported via "../../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Sidebar/LeftSidebar/ScaledPreview.tsx'
+    Imported via "../../../app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/ColumnComponent.tsx'
+src/app/(protected)/presentation/[presentationId]/_components/Sidebar/LeftSidebar/ScaledPreview.tsx(5,42): error TS1149: File name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent.tsx' differs from already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/project-card/thumbnail-peview.tsx'
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ColumnComponents.tsx'
+    Imported via "../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Navbar/PresentationMode.tsx'
+    Imported via "../../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor-sidebar/leftsidebar/ScaledPreview.tsx'
+    Imported via "./MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/Editor.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+    Imported via "../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Presentation/PresentationMode.tsx'
+    Imported via "../../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Sidebar/LeftSidebar/ScaledPreview.tsx'
+    Imported via "../../../app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/ColumnComponent.tsx'
+src/app/(protected)/presentation/[presentationId]/page.tsx(15,20): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/Editor.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/Editor.tsx' only in casing.
+  The file is in the program because:
+    Imported via "./_components/editor/Editor" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/page.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/components/global/Editor/ColumnComponent.tsx(9,42): error TS1149: File name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent.tsx' differs from already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/project-card/thumbnail-peview.tsx'
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ColumnComponents.tsx'
+    Imported via "../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Navbar/PresentationMode.tsx'
+    Imported via "../../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor-sidebar/leftsidebar/ScaledPreview.tsx'
+    Imported via "./MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/Editor.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+    Imported via "../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Presentation/PresentationMode.tsx'
+    Imported via "../../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Sidebar/LeftSidebar/ScaledPreview.tsx'
+    Imported via "../../../app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/ColumnComponent.tsx'
+src/components/global/editor/components/ImageComponent.tsx(1,25): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/UploadImage.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/UploadImage.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/UploadImage" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ImageComponent.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+src/components/global/project-card/thumbnail-peview.tsx(1,42): error TS1261: Already included file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent.tsx' differs from file name 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent.tsx' only in casing.
+  The file is in the program because:
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/project-card/thumbnail-peview.tsx'
+    Imported via "@/app/(protected)/presentation/[presentationId]/_components/editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/editor/components/ColumnComponents.tsx'
+    Imported via "../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Navbar/PresentationMode.tsx'
+    Imported via "../../editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor-sidebar/leftsidebar/ScaledPreview.tsx'
+    Imported via "./MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/editor/Editor.tsx'
+    Matched by include pattern '**/*.tsx' in 'D:/[Collage-Project]/AI-Presentation-Builder/tsconfig.json'
+    Imported via "../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Presentation/PresentationMode.tsx'
+    Imported via "../../Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/app/(protected)/presentation/[presentationId]/_components/Sidebar/LeftSidebar/ScaledPreview.tsx'
+    Imported via "../../../app/(protected)/presentation/[presentationId]/_components/Editor/MasterRecursiveComponent" from file 'D:/[Collage-Project]/AI-Presentation-Builder/src/components/global/Editor/ColumnComponent.tsx'
+src/components/global/Sidebar/RecentOpen.tsx(40,73): error TS2339: Property 'name' does not exist on type '{ id: string; title: string; createdAt: Date; updatedAt: Date; slides: JsonValue; userId: string; outlines: string[]; isDeleted: boolean; isSellable: boolean | null; isSelectable: boolean | null; variantId: string | null; thumbnail: string | null; themeName: string; }'.
+src/components/global/Sidebar/RecentOpen.tsx(45,52): error TS2339: Property 'name' does not exist on type '{ id: string; title: string; createdAt: Date; updatedAt: Date; slides: JsonValue; userId: string; outlines: string[]; isDeleted: boolean; isSellable: boolean | null; isSelectable: boolean | null; variantId: string | null; thumbnail: string | null; themeName: string; }'.
+src/lib/prisma.ts(27,3): error TS1234: An ambient module declaration is only allowed at the top level in a file.
+src/lib/prisma.ts(29,17): error TS2749: 'PrismaClient' refers to a value, but is being used as a type here. Did you mean 'typeof PrismaClient'?
+src/lib/prisma.ts(32,23): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+src/lib/prisma.ts(33,57): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
